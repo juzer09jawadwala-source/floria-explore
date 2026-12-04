@@ -190,3 +190,37 @@ npx vercel
   <p><em>“Leave no traces except quiet contemplation. What is discovered here remains untamed.”</em></p>
   <sub>THE LIVING CHRONICLES · VOLUME 01 · MMXXIV</sub>
 </div>
+
+---
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `components/BottomBar.tsx`
+- `components/Character3D.tsx`
+- `components/ChroniclesSection.tsx`
+- `components/CursorReveal.tsx`
+- `components/DiscoverySection.tsx`
+- `components/Footer.tsx`
+- `components/Hero.tsx`
+- `components/Modal.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./components/BottomBar";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
